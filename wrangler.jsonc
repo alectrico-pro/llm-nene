@@ -4,6 +4,13 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
+        "routes": [
+        {
+         "pattern": "nene.alectrico.cl",
+         "custom_domain": true
+        }
+        ],
+
 	"name": "llm-nene",
 	"main": "src/index.ts",
 	"compatibility_date": "2025-10-08",
